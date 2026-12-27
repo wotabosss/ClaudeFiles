@@ -1,0 +1,10 @@
+{
+  "name": "BTV festival guide",
+  "short_name": "BTV Guide",
+  "start_url": "./btv.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#00A1FF",
+  "theme_color": "#062E66",
+  "icons": [{ "src": "btv-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+}
